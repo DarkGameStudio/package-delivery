@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "CDZf2QVtLfE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Administrator\\Desktop\\package delivery\\GoogleEarthConnector\\GoogleEarthConnector.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.web.webview2\\1.0.4402.50\\microsoft.web.webview2.1.0.4402.50.nupkg.sha512"
+  ],
+  "logs": []
+}
