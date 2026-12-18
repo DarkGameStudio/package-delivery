@@ -6,4 +6,4 @@
     Minkowski SpaceTime  De Sitter SpaceTime  anti-De Sitter SpaceTime
     Robertson Walker space
     Godel universe    Casimir effect
-    Schwarz metric Kure blackhole
+    Schwarz metric Kurr blackhole
